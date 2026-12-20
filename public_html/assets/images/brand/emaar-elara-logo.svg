@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 64" width="320" height="64" role="img" aria-label="Emaar Elara">
+  <rect x="2" y="8" width="44" height="48" fill="#1B1E23" rx="2"/>
+  <rect x="6" y="12" width="36" height="40" fill="none" stroke="#B39256" stroke-width="1.2" rx="1"/>
+  <path d="M16 21 H32 M16 32 H28 M16 43 H32 M16 21 V43" fill="none" stroke="#FAF8F4" stroke-width="2.4" stroke-linecap="square"/>
+  <text x="60" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="600" letter-spacing="3.5" fill="#1B1E23">EMAAR ELARA</text>
+  <line x1="60" y1="42" x2="176" y2="42" stroke="#B39256" stroke-width="1.2"/>
+  <text x="60" y="53" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.4" fill="#6E6659">GOMTI NAGAR EXTENSION · LUCKNOW</text>
+</svg>

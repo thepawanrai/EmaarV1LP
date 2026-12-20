@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Emaar Elara - Architectural Residence Overview Placeholder">
+  <defs>
+    <linearGradient id="elaraOverviewBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F2EA"/>
+      <stop offset="100%" stop-color="#EAE3D5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#elaraOverviewBg)"/>
+  <g stroke="#B39256" stroke-opacity="0.35" fill="none">
+    <rect x="44" y="44" width="1112" height="812" stroke-width="1.2"/>
+    <rect x="330" y="140" width="540" height="440" stroke="#1B1E23" stroke-opacity="0.22" stroke-width="1.4"/>
+    <rect x="366" y="176" width="468" height="368" stroke-width="1"/>
+    <line x1="600" y1="140" x2="600" y2="580" stroke="#1B1E23" stroke-opacity="0.16" stroke-width="1"/>
+    <line x1="330" y1="360" x2="870" y2="360" stroke="#1B1E23" stroke-opacity="0.16" stroke-width="1"/>
+    <line x1="260" y1="580" x2="940" y2="580" stroke="#B39256" stroke-opacity="0.6" stroke-width="1.8"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="600" y="654" font-family="Georgia, serif" font-size="18" letter-spacing="3.5" fill="#9A7B43">OFFICIAL PROJECT RENDER PLACEHOLDER</text>
+    <text x="600" y="702" font-family="Georgia, serif" font-size="34" fill="#1B1E23">Emaar Elara · Gomti Nagar Extension</text>
+    <text x="600" y="746" font-family="system-ui, -apple-system, sans-serif" font-size="18" fill="#545860">3 BHK Luxury Residences · Standalone Tower · Request Brochure for Official Renders</text>
+  </g>
+</svg>

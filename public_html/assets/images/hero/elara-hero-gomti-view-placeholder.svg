@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Emaar Elara - Gomti Orientation &amp; Expansive Balconies Placeholder">
+  <defs>
+    <linearGradient id="elaraHeroBg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E2228"/>
+      <stop offset="60%" stop-color="#282D35"/>
+      <stop offset="100%" stop-color="#16191D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#elaraHeroBg2)"/>
+  <g stroke="#C8AA70" stroke-opacity="0.24" fill="none">
+    <line x1="60" y1="60" x2="1540" y2="60" stroke-width="1"/>
+    <line x1="60" y1="840" x2="1540" y2="840" stroke-width="1"/>
+    <path d="M760 660 Q960 620 1160 660 T1460 650" stroke-width="1.4" stroke-opacity="0.35"/>
+    <path d="M760 695 Q960 655 1160 695 T1460 685" stroke-width="1" stroke-opacity="0.25"/>
+    <rect x="850" y="180" width="440" height="390" stroke-width="1.2"/>
+    <rect x="880" y="210" width="380" height="150" stroke-width="0.9"/>
+    <rect x="880" y="385" width="380" height="150" stroke-width="0.9"/>
+    <line x1="850" y1="570" x2="1290" y2="570" stroke-width="2" stroke-opacity="0.45"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="1070" y="748" font-family="Georgia, serif" font-size="20" letter-spacing="4" fill="#C8AA70">OFFICIAL RESIDENCE VISUAL PLACEHOLDER</text>
+    <text x="1070" y="784" font-family="system-ui, -apple-system, sans-serif" font-size="16" fill="#B9B2A4">Three-Side-Open Residences &amp; Expansive Balconies · Gomti Orientation</text>
+  </g>
+</svg>

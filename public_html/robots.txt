@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /handlers/
+Disallow: /includes/
+Disallow: /storage/
+Disallow: /thank-you.php
+
+# Update with your production domain before launch:
+# Sitemap: https://yourdomain.com/sitemap.xml

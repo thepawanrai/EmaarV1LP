@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Emaar Elara - Expansive Balconies &amp; Gomti Orientation Placeholder">
+  <rect width="1200" height="900" fill="#EFEAE0"/>
+  <g stroke="#B39256" stroke-opacity="0.45" fill="none">
+    <rect x="44" y="44" width="1112" height="812" stroke-width="1"/>
+    <rect x="260" y="160" width="680" height="390" stroke="#1B1E23" stroke-opacity="0.25" stroke-width="1.3"/>
+    <line x1="260" y1="450" x2="940" y2="450" stroke="#1B1E23" stroke-opacity="0.35" stroke-width="1.6"/>
+    <path d="M320 505 Q460 480 600 505 T880 505" stroke="#B39256" stroke-width="1.5"/>
+    <path d="M320 530 Q460 505 600 530 T880 530" stroke="#B39256" stroke-width="1.1"/>
+  </g>
+  <text x="600" y="704" text-anchor="middle" font-family="Georgia, serif" font-size="16" letter-spacing="3.5" fill="#9A7B43">BALCONIES · VISUAL PLACEHOLDER</text>
+  <text x="600" y="746" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#1B1E23">Expansive Balconies · Gomti Orientation</text>
+  <text x="600" y="782" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#4E535A">Request brochure for official balcony &amp; view perspectives</text>
+</svg>

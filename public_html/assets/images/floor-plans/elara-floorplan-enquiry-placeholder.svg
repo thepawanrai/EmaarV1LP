@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 460" width="1340" height="460" role="img" aria-label="Emaar Elara - Official 3 BHK Floor Plans Available Upon Request">
+  <defs>
+    <linearGradient id="elaraPlanBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F4"/>
+      <stop offset="100%" stop-color="#EFE9DC"/>
+    </linearGradient>
+  </defs>
+  <rect width="1340" height="460" fill="url(#elaraPlanBg)"/>
+  <g stroke="#B39256" stroke-opacity="0.3" fill="none">
+    <rect x="28" y="28" width="1284" height="404" stroke-width="1.2"/>
+    <rect x="80" y="70" width="320" height="320" stroke="#1B1E23" stroke-opacity="0.16" stroke-width="1"/>
+    <rect x="110" y="100" width="140" height="120" stroke="#1B1E23" stroke-opacity="0.14" stroke-width="1"/>
+    <rect x="250" y="100" width="120" height="120" stroke="#1B1E23" stroke-opacity="0.14" stroke-width="1"/>
+    <rect x="110" y="220" width="260" height="140" stroke="#1B1E23" stroke-opacity="0.14" stroke-width="1"/>
+    <rect x="940" y="70" width="320" height="320" stroke="#1B1E23" stroke-opacity="0.16" stroke-width="1"/>
+    <rect x="970" y="100" width="140" height="140" stroke="#1B1E23" stroke-opacity="0.14" stroke-width="1"/>
+    <rect x="1110" y="100" width="120" height="140" stroke="#1B1E23" stroke-opacity="0.14" stroke-width="1"/>
+    <rect x="970" y="240" width="260" height="120" stroke="#1B1E23" stroke-opacity="0.14" stroke-width="1"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="670" y="176" font-family="Georgia, serif" font-size="16" letter-spacing="3.5" fill="#9A7B43">ARCHITECTURAL LAYOUTS · 3 BHK LUXURY RESIDENCES</text>
+    <text x="670" y="224" font-family="Georgia, serif" font-size="32" fill="#1B1E23">Official Floor Plans Available Upon Request</text>
+    <text x="670" y="264" font-family="system-ui, -apple-system, sans-serif" font-size="16" fill="#4E535A">Three-side-open tower layouts and balcony specifications shared via official brochure.</text>
+  </g>
+</svg>

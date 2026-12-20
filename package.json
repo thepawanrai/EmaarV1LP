@@ -1,0 +1,14 @@
+{
+  "name": "emaar-elara-lucknow-php",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI Studio workspace runner for the Emaar Elara pure PHP website inside /public_html (Hostinger-ready, zero runtime dependencies).",
+  "scripts": {
+    "dev": "node preview-server.mjs",
+    "build": "node preview-server.mjs --verify",
+    "lint": "node preview-server.mjs --verify"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

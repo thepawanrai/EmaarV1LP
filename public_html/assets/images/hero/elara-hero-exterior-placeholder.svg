@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Emaar Elara - Standalone Tower Architectural Visual Placeholder">
+  <defs>
+    <linearGradient id="elaraHeroBg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#191C21"/>
+      <stop offset="55%" stop-color="#23272E"/>
+      <stop offset="100%" stop-color="#14171B"/>
+    </linearGradient>
+    <linearGradient id="elaraHorizon1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B39256" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#191C21" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#elaraHeroBg1)"/>
+  <rect x="0" y="580" width="1600" height="320" fill="url(#elaraHorizon1)"/>
+  <g stroke="#B39256" stroke-opacity="0.22" fill="none">
+    <line x1="60" y1="60" x2="1540" y2="60" stroke-width="1"/>
+    <line x1="60" y1="840" x2="1540" y2="840" stroke-width="1"/>
+    <rect x="880" y="130" width="380" height="580" stroke-width="1.4"/>
+    <rect x="910" y="160" width="320" height="520" stroke-width="0.9"/>
+    <line x1="910" y1="225" x2="1230" y2="225" stroke-width="0.8"/>
+    <line x1="910" y1="290" x2="1230" y2="290" stroke-width="0.8"/>
+    <line x1="910" y1="355" x2="1230" y2="355" stroke-width="0.8"/>
+    <line x1="910" y1="420" x2="1230" y2="420" stroke-width="0.8"/>
+    <line x1="910" y1="485" x2="1230" y2="485" stroke-width="0.8"/>
+    <line x1="910" y1="550" x2="1230" y2="550" stroke-width="0.8"/>
+    <line x1="910" y1="615" x2="1230" y2="615" stroke-width="0.8"/>
+    <line x1="1016" y1="160" x2="1016" y2="680" stroke-width="0.8"/>
+    <line x1="1124" y1="160" x2="1124" y2="680" stroke-width="0.8"/>
+    <line x1="760" y1="710" x2="1380" y2="710" stroke-opacity="0.45" stroke-width="1.5"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="1070" y="756" font-family="Georgia, serif" font-size="20" letter-spacing="4" fill="#C8AA70">OFFICIAL ARCHITECTURAL VISUAL PLACEHOLDER</text>
+    <text x="1070" y="790" font-family="system-ui, -apple-system, sans-serif" font-size="16" fill="#B9B2A4">Emaar Elara · Standalone Tower Elevation (16:9)</text>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Emaar Elara - Three-Side-Open Architecture Placeholder">
+  <rect width="1200" height="900" fill="#F4EFE6"/>
+  <g stroke="#B39256" stroke-opacity="0.45" fill="none">
+    <rect x="44" y="44" width="1112" height="812" stroke-width="1"/>
+    <polygon points="600,150 860,300 860,550 600,640 340,550 340,300" stroke="#1B1E23" stroke-opacity="0.28" stroke-width="1.5"/>
+    <line x1="600" y1="150" x2="600" y2="640" stroke="#1B1E23" stroke-opacity="0.2" stroke-width="1"/>
+    <line x1="340" y1="300" x2="860" y2="300" stroke="#B39256" stroke-width="1.2"/>
+  </g>
+  <text x="600" y="704" text-anchor="middle" font-family="Georgia, serif" font-size="16" letter-spacing="3.5" fill="#9A7B43">ARCHITECTURE · VISUAL PLACEHOLDER</text>
+  <text x="600" y="746" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#1B1E23">Three-Side-Open Design</text>
+  <text x="600" y="782" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#4E535A">Official architectural elevation visuals shared via advisory desk</text>
+</svg>

@@ -1,0 +1,8 @@
+{
+  "name": "Emaar Elara Lucknow — 3 BHK Luxury Residences | GreenNest Realtors",
+  "description": "Explore Emaar Elara, premium 3 BHK luxury residences at CP, Sector 7, Gomti Nagar Extension, Lucknow. Developed by Emaar India Limited and marketed by GreenNest Realtors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

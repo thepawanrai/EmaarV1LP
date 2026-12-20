@@ -1,0 +1,496 @@
+/* ==========================================================================
+   Emaar Elara — Replicated KSMB Royal Retreat Responsive Breakpoints (Pure CSS3)
+   ========================================================================== */
+
+@media (max-width: 1180px) {
+    .navbar-nav {
+        gap: 14px;
+    }
+
+    .header-phone-link {
+        display: none;
+    }
+
+    .highlights-strip {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .amenities-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .developer-stats-grid,
+    .collection-bank-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 991px) {
+    html {
+        scroll-padding-top: 68px;
+    }
+
+    /* Mobile Header: Logo stays left, Brochure + Toggle stay top-right on a single line */
+    .navbar {
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0 10px;
+        min-height: 62px;
+        padding-block: 8px;
+    }
+
+    .navbar-brand {
+        flex: 1 1 auto;
+        min-width: 0;
+        max-width: calc(100% - 170px);
+    }
+
+    .navbar-brand img {
+        height: 34px;
+        width: auto;
+        max-width: 100%;
+        object-fit: contain;
+        object-position: left center;
+    }
+
+    .navbar-mobile-controls {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 8px;
+        flex-shrink: 0;
+        margin-left: auto;
+    }
+
+    .navbar-actions {
+        display: none;
+    }
+
+    .navbar-collapse {
+        display: none;
+        flex-basis: 100%;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 12px 0 8px;
+        margin-top: 8px;
+        border-top: 1px solid #e4e7e6;
+    }
+
+    .navbar-collapse.is-open {
+        display: flex;
+    }
+
+    .navbar-nav {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
+        margin: 0;
+        width: 100%;
+    }
+
+    .nav-item {
+        width: 100%;
+    }
+
+    .nav-link {
+        display: block;
+        width: 100%;
+        padding: 10px 4px;
+        border-bottom: 1px solid #f1f3f2;
+    }
+
+    .nav-item:last-child .nav-link {
+        border-bottom: 0;
+    }
+
+    /* Hero stacks cleanly on tablet & mobile */
+    .hero {
+        display: block;
+        min-height: 0;
+        padding-block: 0;
+        background-color: var(--white);
+    }
+
+    .hero-carousel {
+        position: relative;
+        inset: auto;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 3 / 2;
+        max-height: 520px;
+    }
+
+    .hero-slides {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .hero-arrow-btn {
+        width: 34px;
+        height: 34px;
+    }
+
+    .hero-arrow-btn.next {
+        right: 14px;
+    }
+
+    .hero-arrow-btn img {
+        width: 13px;
+        height: 13px;
+    }
+
+    .form-content {
+        position: static;
+        left: auto;
+        transform: none;
+        width: calc(100% - 32px);
+        max-width: 520px;
+        margin: 18px auto 26px;
+    }
+
+    .overview-grid,
+    .connectivity-grid,
+    .price-grid,
+    .location-grid,
+    .developer-grid,
+    .contact-layout,
+    .call-action-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .features-strip-grid,
+    .floor-plans-grid,
+    .gallery-track {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-controls {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .modal-backdrop-wrap {
+        padding: 14px;
+        align-items: flex-start;
+    }
+
+    .modal-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .enquiry-popup-right {
+        border-left: 0;
+        border-top: 1px solid #e1e6e4;
+    }
+
+    .sticky_contact {
+        display: none;
+    }
+
+    body {
+        padding-bottom: 58px;
+    }
+
+    .mobile-sticky-cta {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 980;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        min-height: 52px;
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+        background-color: var(--cta-primary);
+        border-top: 2px solid var(--cta-gold);
+        box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.24);
+    }
+
+    .sticky-cta-item {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        min-height: 52px;
+        padding: 6px;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        color: var(--white);
+        background-color: var(--cta-primary);
+        border: 0;
+        border-right: 1px solid rgba(255, 255, 255, 0.25);
+        cursor: pointer;
+        white-space: nowrap;
+        transition: background-color var(--transition-fast);
+    }
+
+    .sticky-cta-item:hover,
+    .sticky-cta-item:focus-visible {
+        background-color: var(--cta-primary-hover);
+        color: var(--white);
+    }
+
+    .sticky-cta-item svg {
+        flex-shrink: 0;
+        color: var(--white);
+    }
+
+    .sticky-cta-item:last-child {
+        border-right: 0;
+    }
+
+    .sticky-cta-whatsapp,
+    .sticky-cta-primary {
+        background-color: var(--cta-primary);
+        color: var(--white);
+    }
+}
+
+@media (max-width: 640px) {
+    .container {
+        padding-inline: 16px;
+    }
+
+    .navbar {
+        min-height: 58px;
+        padding-block: 6px;
+    }
+
+    .navbar-brand {
+        max-width: calc(100% - 144px);
+    }
+
+    .navbar-brand img {
+        height: 28px;
+    }
+
+    .navbar-mobile-controls {
+        gap: 6px;
+    }
+
+    .navbar-mobile-controls .brochure-pill-btn {
+        padding: 6px 10px;
+        font-size: 12.5px;
+        gap: 5px;
+        border-radius: 4px;
+    }
+
+    .navbar-mobile-controls .brochure-pill-btn svg {
+        width: 13px;
+        height: 13px;
+    }
+
+    .navbar-toggler {
+        width: 36px;
+        height: 34px;
+        padding: 5px;
+    }
+
+    .section-block {
+        padding-block: 36px;
+    }
+
+    .hero-carousel {
+        height: auto;
+        aspect-ratio: 3 / 2;
+    }
+
+    .hero-arrow-btn {
+        width: 30px;
+        height: 30px;
+    }
+
+    .hero-arrow-btn.prev { left: 8px; }
+    .hero-arrow-btn.next { right: 8px; }
+
+    .form-content {
+        width: calc(100% - 24px);
+        padding: 18px 16px;
+        margin: 14px auto 20px;
+        border-width: 3px;
+    }
+
+    .banner-title {
+        font-size: 20px;
+    }
+
+    .banner-price-tag {
+        font-size: 18px;
+    }
+
+    .title-heading {
+        font-size: 23px;
+        margin-bottom: 16px;
+    }
+
+    .section-tab-row h2 {
+        min-width: 140px;
+        padding: 10px 14px;
+        font-size: 13px;
+    }
+
+    .highlights-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .filter-bar {
+        gap: 8px;
+    }
+
+    .filter-btn {
+        padding: 7px 12px;
+        font-size: 12.5px;
+    }
+
+    .amenities-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .our_aminities_box {
+        padding: 14px 10px;
+    }
+
+    .our_aminities_box h4 {
+        font-size: 13px;
+    }
+
+    .table-grid-card th,
+    .table-grid-card td {
+        padding: 10px 10px;
+        font-size: 13px;
+    }
+
+    .table-custom thead th,
+    .table-custom tbody td {
+        padding: 10px 8px;
+        font-size: 12.5px;
+    }
+
+    .table-custom .btn-dark-solid {
+        padding: 7px 10px;
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+    .floor-plan-showcase {
+        padding: 8px;
+        margin-bottom: 16px;
+    }
+
+    .floor-plan-showcase .plan-box-trigger {
+        padding: 8px 14px;
+        font-size: 13px;
+    }
+
+    .floor-plan-info {
+        padding: 14px 16px;
+    }
+
+    .location-details-box {
+        padding: 16px;
+    }
+
+    .location-points li {
+        flex-wrap: wrap;
+        gap: 4px 12px;
+        font-size: 13.5px;
+    }
+
+    .map-frame-box,
+    .map-frame-box iframe {
+        min-height: 280px;
+    }
+
+    .virtual-tour-banner {
+        height: 240px;
+    }
+
+    .virtual-tour-band {
+        padding: 18px 14px;
+        gap: 6px;
+    }
+
+    .virtual-tour-play {
+        width: 52px;
+        height: 52px;
+    }
+
+    .virtual-tour-play svg {
+        width: 22px;
+        height: 22px;
+    }
+
+    .virtual-tour-title {
+        font-size: 20px;
+    }
+
+    .virtual-tour-subtitle {
+        font-size: 14px;
+    }
+
+    .contact-info-box,
+    .contact-form-card {
+        padding: 20px 16px;
+    }
+
+    .enquiry-popup-left,
+    .enquiry-popup-right {
+        padding: 18px 16px;
+    }
+
+    .assure-grid {
+        gap: 8px;
+    }
+
+    .form-grid-two,
+    .collection-bank-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ty-hero-final {
+        min-height: 0;
+        padding-block: 44px;
+    }
+
+    .ty-hero-actions .btn {
+        width: 100%;
+    }
+
+    .call-action {
+        padding-block: 30px;
+    }
+
+    .call-action h2 {
+        font-size: 22px;
+    }
+
+    .accordion-trigger {
+        padding: 14px 16px;
+        font-size: 14.5px;
+    }
+
+    .accordion-panel {
+        padding: 0 16px 14px;
+        font-size: 14px;
+    }
+
+    .footer-bottom-bar {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .sticky-cta-item {
+        font-size: 11px;
+        min-height: 50px;
+    }
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Emaar India Limited - Developer Profile Placeholder">
+  <defs>
+    <linearGradient id="emaarDevBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1B1E23"/>
+      <stop offset="100%" stop-color="#272B32"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#emaarDevBg)"/>
+  <g stroke="#B39256" stroke-opacity="0.35" fill="none">
+    <rect x="48" y="48" width="1104" height="804" stroke-width="1.2"/>
+    <rect x="420" y="180" width="360" height="360" stroke-width="1"/>
+    <path d="M530 280 H670 M530 360 H640 M530 440 H670 M530 280 V440" stroke="#FAF8F4" stroke-width="6" stroke-linecap="square"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="600" y="622" font-family="Georgia, serif" font-size="18" letter-spacing="4" fill="#C8AA70">PROMOTER &amp; DEVELOPER</text>
+    <text x="600" y="672" font-family="Georgia, serif" font-size="38" fill="#FAF8F4">Emaar India Limited</text>
+    <text x="600" y="716" font-family="system-ui, -apple-system, sans-serif" font-size="18" fill="#B9B2A4">Developer of Emaar Elara · Gomti Nagar Extension, Lucknow</text>
+  </g>
+</svg>
